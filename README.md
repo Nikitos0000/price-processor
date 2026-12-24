@@ -70,7 +70,7 @@ price-processor/
 
 1. **Клонировать репозиторий:**
 ```bash
-git clone https://github.com
+git clone https://github.com/Nikitos0000/price-processor.git
 cd price-processor
 ```
 
